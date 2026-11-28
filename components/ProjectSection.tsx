@@ -12,6 +12,14 @@ interface CardData {
 
 const cardData: CardData[] = [
   {
+    title: "BookChatBot",
+    author: "Python / Flask / LangChain / Pinecone / Gemini",
+    imgSrc: "/data/BookChatBot.png",
+    cardDescription:
+      "BookChatBot is an AI-powered RAG chatbot that lets users have interactive, context-aware conversations with books and PDF documents using Google Gemini 2.0, LangChain, and Pinecone vector search.",
+    github: "https://github.com/ujjwal-207/bookchatbot-",
+  },
+  {
     title: "Practise Question",
     author: "AI / Next.js / Web App",
     imgSrc: "/data/Practise.png",

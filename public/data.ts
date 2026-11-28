@@ -33,6 +33,11 @@ export const featuredprojects = [
 
 export const projects =[
   {
+    title:"BookChatBot",
+    description:"AI-powered RAG chatbot for interactive, context-aware conversations with PDF books using Google Gemini, LangChain, and Pinecone vector search",
+    github:"https://github.com/ujjwal-207/bookchatbot-"
+  },
+  {
     title:"MCQ",
     description:"Custom MCQ Generation: Create questions based on specific topics from the uploaded content",
     github:"https://github.com/ujjwal-207/MCQ"
